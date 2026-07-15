@@ -1,0 +1,41 @@
+/* ZhyJen CodeLab • Encouragement Generator • starter styles */
+
+.stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  background: #fff7ed;
+  padding: 2rem;
+}
+
+.card {
+  max-width: 520px;
+  background: #ffffff;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+}
+
+.message {
+  font-size: 1.25rem;
+  line-height: 1.6;
+  min-height: 4rem;
+}
+
+button {
+  margin-top: 1rem;
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 999px;
+  border: none;
+  background: #f97316;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #ea580c;
+}

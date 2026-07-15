@@ -1,0 +1,47 @@
+/* ZhyJen CodeLab • Mini Capstone • starter styles */
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+  line-height: 1.6;
+}
+
+.hero {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  /* TODO: pick a hero color or gradient that fits your audience */
+  background: #0f172a;
+  color: #ffffff;
+}
+
+main {
+  max-width: 720px;
+  margin: 3rem auto;
+  padding: 0 1.5rem;
+}
+
+.feature,
+.about {
+  margin-bottom: 3rem;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-family: inherit;
+  font-size: 1rem;
+}

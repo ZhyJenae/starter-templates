@@ -1,0 +1,29 @@
+/* ZhyJen CodeLab • Encouragement Card • starter styles */
+
+.stage {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  /* TODO: change the page background */
+  background: #f5f3ff;
+  padding: 2rem;
+}
+
+.card {
+  /* TODO: pick a card background color */
+  background: #ffffff;
+  /* TODO: pick padding so the text breathes */
+  padding: 2.5rem 2rem;
+  /* TODO: round the corners and add a soft shadow */
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  max-width: 480px;
+  text-align: center;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+/* TODO: style your heading (color, size, weight) */
+/* TODO: style the message text (font size, italic?) */
+/* TODO: style the signature line (smaller, lighter color) */

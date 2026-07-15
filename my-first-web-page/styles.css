@@ -1,0 +1,17 @@
+/* ZhyJen CodeLab • My First Web Page • starter styles */
+/* Style your page below. The .page wrapper gives you padding and a max width. */
+
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  font-family: system-ui, -apple-system, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+}
+
+/* TODO: pick a background color or image for the page */
+
+/* TODO: style your h1 (color, size, alignment) */
+
+/* TODO: style your list and links */
